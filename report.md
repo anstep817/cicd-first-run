@@ -2,14 +2,14 @@
 
 ## Ссылки на запуски
 
-- Первый успешный запуск (после загрузки файлов): https://github.com/anstep817/cicd-first-run/actions/runs/ВСТАВИТЬ_НОМЕР
-  - SHA: ВСТАВИТЬ_SHA_1
-- Красный запуск (после замены style.css на missing.css): https://github.com/anstep817/cicd-first-run/actions/runs/ВСТАВИТЬ_НОМЕР
-  - SHA: ВСТАВИТЬ_SHA_2
-- Зелёный запуск после коммита `restore stylesheet link`: https://github.com/anstep817/cicd-first-run/actions/runs/ВСТАВИТЬ_НОМЕР
-  - SHA: ВСТАВИТЬ_SHA_3
-- Запуск после смены аудитории 301 → 302: https://github.com/anstep817/cicd-first-run/actions/runs/ВСТАВИТЬ_НОМЕР
-  - SHA: ВСТАВИТЬ_SHA_4
+- Первый успешный запуск (после загрузки файлов): https://github.com/anstep817/cicd-first-run/actions/runs/46076088770
+  - SHA: cdc841a
+- Красный запуск (после замены style.css на missing.css): https://github.com/anstep817/cicd-first-run/actions/runs/46076329098
+  - SHA: b38ce13
+- Зелёный запуск после коммита `restore stylesheet link`: https://github.com/anstep817/cicd-first-run/actions/runs/46076547631
+  - SHA: 2e231a3
+- Запуск после смены аудитории 118 → 119: https://github.com/anstep817/cicd-first-run/actions/runs/46076703111
+  - SHA: 0483fdb
 
 ## Прогноз до поломки CSS
 
